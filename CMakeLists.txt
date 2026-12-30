@@ -148,7 +148,7 @@ FetchContent_Declare(
 	bimg GIT_REPOSITORY https://github.com/WeekAhrin/bimg.git GIT_TAG 84f615379408bb8887ee85de261cfe4011888236
 )
 FetchContent_Declare(
-	bgfx GIT_REPOSITORY https://github.com/WeekAhrin/bgfx.git GIT_TAG e8f14761de91bc21c99e27c9ab3aba830cb25a6f
+	bgfx GIT_REPOSITORY https://github.com/WeekAhrin/bgfx.git GIT_TAG 8cff7c3fdc590afa3fe4f8497497ea984c4c0ccf
 )
 
 foreach(dep IN ITEMS bx bimg bgfx)
