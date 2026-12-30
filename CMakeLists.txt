@@ -145,7 +145,7 @@ FetchContent_Declare(
 	bx GIT_REPOSITORY https://github.com/WeekAhrin/bx.git GIT_TAG 8a097db68200cb51980010d629764bcaed117916
 )
 FetchContent_Declare(
-	bimg GIT_REPOSITORY https://github.com/WeekAhrin/bimg.git GIT_TAG 3a5c44a26f33a58f74f89fa05da0845eb6e34574
+	bimg GIT_REPOSITORY https://github.com/WeekAhrin/bimg.git GIT_TAG b4f554c98b2effa387fd753d89ef62461c8cf0dd
 )
 FetchContent_Declare(
 	bgfx GIT_REPOSITORY https://github.com/WeekAhrin/bgfx.git GIT_TAG 3ebb4af051d2b78b53126914e986bdd98d71f385
