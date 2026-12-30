@@ -1,4 +1,6 @@
 # bgfx.cmake
+
+> **Reflet Fork (`reflet` branch):** Pins the custom Reflet forks of `bgfx`, `bx`, and `bimg` directly via `FetchContent_Declare` (zero patches). See [docs/reflet.md](docs/reflet.md) for pinned SHAs and details.
 [![Build Status](https://github.com/bkaradzic/bgfx.cmake/workflows/Release/badge.svg)](https://github.com/bkaradzic/bgfx.cmake/workflows/Release/badge.svg)
 
 **NOTE: This port only made to be used as C++ library, some features (such as bindings) might not work! For those features, please use original repo with GENie instead.**
