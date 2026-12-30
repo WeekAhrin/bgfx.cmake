@@ -7,7 +7,7 @@ It pins the custom Reflet forks of `bx`, `bimg`, and `bgfx` directly via `FetchC
 ## Pinned Revisions
 
 - **Upstream `bgfx.cmake` base:** `bde764cb5c705241fb9cb1bab22cc9e7327e61cb`
-- **[WeekAhrin/bgfx](https://github.com/WeekAhrin/bgfx) (`reflet`):** `683175ed064fd9d0b5026c0c73f77ae068ff9249` (base `177faf1c8475f05f240e5d8c8e32c9785ad12af7`, `BGFX_API_VERSION 178`) — see [docs/reflet.md](https://github.com/WeekAhrin/bgfx/blob/reflet/docs/reflet.md)
+- **[WeekAhrin/bgfx](https://github.com/WeekAhrin/bgfx) (`reflet`):** `e8f14761de91bc21c99e27c9ab3aba830cb25a6f` (base `177faf1c8475f05f240e5d8c8e32c9785ad12af7`, `BGFX_API_VERSION 178`) — see [docs/reflet.md](https://github.com/WeekAhrin/bgfx/blob/reflet/docs/reflet.md)
 - **[WeekAhrin/bx](https://github.com/WeekAhrin/bx) (`reflet`):** `2a21ab37c04a8ff227ee1635ff74819535a2701f` (base `c2be5e0797dcca980bbaa9cd78ad55b643108f6f`) — see [docs/reflet.md](https://github.com/WeekAhrin/bx/blob/reflet/docs/reflet.md)
 - **[WeekAhrin/bimg](https://github.com/WeekAhrin/bimg) (`reflet`):** `84f615379408bb8887ee85de261cfe4011888236` (base `029c3eaf02bcf46d0aef3525f25792f1085128d8`) — see [docs/reflet.md](https://github.com/WeekAhrin/bimg/blob/reflet/docs/reflet.md)
 
